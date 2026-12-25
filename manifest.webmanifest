@@ -1,0 +1,22 @@
+{
+ "name": "Baron von Richthofen",
+ "short_name": "Richthofen",
+ "description": "Air combat over the Western Front, 1916 to 1918",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#180d09",
+ "theme_color": "#180d09",
+ "icons": [
+  {
+   "src": "apple-touch-icon.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
